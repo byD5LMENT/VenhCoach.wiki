@@ -1,4 +1,4 @@
-* [Define vision](xxxx)
+* [Define vision](https://github.com/byD5LMENT/Venhcoach/wiki/Define-vision)
 
 * [Research](xxxx)
 
