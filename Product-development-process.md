@@ -1,5 +1,3 @@
-# Product development process
-
 * [Define vision](xxxx)
 
 * [Research](xxxx)
