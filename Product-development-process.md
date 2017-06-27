@@ -6,6 +6,6 @@
 
 * [Build initial user base](xxxx)
 
-* [Protptipe](xxxx)
+* [Prototipe](xxxx)
 
 * [Build MVP](xxxx)
