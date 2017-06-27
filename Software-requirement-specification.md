@@ -1,4 +1,3 @@
-# Software requirement specification to Vencoach
 1. Introduction
     1. Purpose
     2. Scope
