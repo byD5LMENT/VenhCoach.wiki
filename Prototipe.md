@@ -1,7 +1,7 @@
 # Prototipe
 
 
-* [Define Target Platform](./DefineTargetPlatform)
+* [Define Target Platform](./PROT_DefineTargetPlatform)
 
 * [Mockups]()
 
