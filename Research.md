@@ -1,3 +1,3 @@
 * [Competitors and similar business]()
-* [Potencial customers](https://github.com/byD5LMENT/Venhcoach/wiki/Potencial-customers)
+* [Potencial customers](./PotencialCustomers)
 * [Is it economically viable?]()
