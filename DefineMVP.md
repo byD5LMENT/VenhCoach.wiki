@@ -2,8 +2,8 @@
 
 * [Define posible features](./DefinePosibleFeatures)
 
-* [Explore trade offs]()
+* [Explore trade offs](./ExploreTradeOffs)
 
-* [Select reduce set for MVP]()
+* [Select reduce set for MVP](./SelectReduceSetForMVP)
 
-* [Build economic model]()
+* [Build economic model](./BuildEconomicModel)
