@@ -3,6 +3,14 @@
 
 * [Marketing](./BMVP_Marketing)
 
-### Select Technology
+## Select Technology
 
-### Code
+### Back-end
+
+### Front-end
+
+### Hosting
+
+### Payment provider
+
+## Code
