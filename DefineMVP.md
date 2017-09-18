@@ -1,9 +1,9 @@
 # Define MVP
 
-* [Define posible features](./DefinePosibleFeatures)
+* [Define posible features](./DEFMVP_DefinePosibleFeatures)
 
-* [Explore trade offs](./ExploreTradeOffs)
+* [Explore trade offs](./DEFMVP_ExploreTradeOffs)
 
-* [Select reduce set for MVP](./SelectReduceSetForMVP)
+* [Select reduce set for MVP](./DEFMVP_SelectReduceSetForMVP)
 
-* [Build economic model](./BuildEconomicModel)
+* [Build economic model](./DEFMVP_BuildEconomicModel)
