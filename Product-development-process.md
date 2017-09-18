@@ -2,7 +2,7 @@
 
 * [Research](./Research)
 
-* [Define MVP](xxxx)
+* [Define MVP](./DefineMVP)
 
 * [Build initial user base](xxxx)
 
