@@ -1,6 +1,6 @@
 * [Define vision](./Define-vision)
 
-* [Research](https://github.com/byD5LMENT/Venhcoach/wiki/Research)
+* [Research](./Research)
 
 * [Define MVP](xxxx)
 
@@ -10,4 +10,4 @@
 
 * [Build MVP](xxxx)
 
-* [Launch](https://github.com/byD5LMENT/VenhCoach/wiki/Launch)
+* [Launch](./Launch)
