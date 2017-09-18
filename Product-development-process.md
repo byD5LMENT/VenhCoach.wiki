@@ -6,7 +6,7 @@
 
 * [Build initial user base](xxxx)
 
-* [Prototipe](xxxx)
+* [Prototipe](./Prototipe)
 
 * [Build MVP](xxxx)
 
