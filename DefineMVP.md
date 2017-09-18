@@ -1,6 +1,6 @@
 # Define MVP
 
-* [Define posible features]()
+* [Define posible features](./DefinePosibleFeatures)
 
 * [Explore trade offs]()
 
