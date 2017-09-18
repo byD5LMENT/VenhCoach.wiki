@@ -1,3 +1,3 @@
 * [Competitors and similar business](./RES_CompetitorsAndSimilarBusiness)
-* [Potencial customers](./PotencialCustomers)
-* [Is it economically viable?]()
+* [Potencial customers](./RES_PotencialCustomers)
+* [Is it economically viable?](./RES_IsItEconomicallyViable)
