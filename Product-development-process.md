@@ -4,7 +4,7 @@
 
 * [Define MVP](./DefineMVP)
 
-* [Build initial user base](xxxx)
+* [Build initial user base](./BuildInitialUserBase)
 
 * [Prototipe](./Prototipe)
 
